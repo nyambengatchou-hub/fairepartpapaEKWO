@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Célébration de vie – Papa Tagni Ekwo Andreas</title>
+<style>
+  :root{--cream:#fdf8ef;--paper:#fffdf8;--gold:#c9a24a;--gold-soft:#e8d4a0;--burgundy:#7a1f2b;--muted:#6e6259;--shadow:0 10px 30px rgba(60,40,20,.12)}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; scroll-padding-top:70px}
+  body{margin:0; font-family:Georgia,"Times New Roman",serif; color:#2a2420;
+    background:linear-gradient(180deg,#fbf3e2 0%,var(--cream) 60%,#f6ecd9 100%); min-height:100vh}
+
+  header.menu{position:sticky; top:0; z-index:20; background:rgba(253,248,239,.96);
+    backdrop-filter:blur(6px); border-bottom:1px solid var(--gold-soft)}
+  header.menu .bar{max-width:1100px; margin:0 auto; padding:10px 16px;
+    display:flex; align-items:center; justify-content:space-between; gap:12px}
+  .brand{color:var(--burgundy); font-weight:bold; white-space:nowrap}
+  nav.links{display:flex; gap:4px; overflow-x:auto; scrollbar-width:thin}
+  nav.links a{flex:0 0 auto; text-decoration:none; color:var(--muted); font-size:.85rem;
+    padding:6px 11px; border-radius:999px}
+  nav.links a:hover,nav.links a:focus-visible{color:var(--burgundy); background:var(--gold-soft); outline:none}
+
+  section{padding:40px 16px; scroll-margin-top:60px}
+  section.alt{background:rgba(232,212,160,.18)}
+  .wrap{max-width:900px; margin:0 auto}
+  h2.title{text-align:center; color:var(--burgundy); font-weight:normal;
+    font-size:clamp(1.5rem,3vw,2.2rem); margin:0 0 22px}
+
+  figure.scan{margin:0 0 24px; background:var(--paper); padding:10px;
+    border:1px solid var(--gold-soft); border-radius:12px; box-shadow:var(--shadow)}
+  figure.scan:last-child{margin-bottom:0}
+  figure.scan img{display:block; width:100%; height:auto; border-radius:6px; cursor:zoom-in}
+
+  footer{height:24px}
+
+  #lightbox{position:fixed; inset:0; background:rgba(20,14,8,.9); display:none;
+    align-items:center; justify-content:center; padding:16px; z-index:50}
+  #lightbox.open{display:flex}
+  #lightbox img{max-width:100%; max-height:92vh; border-radius:6px}
+  #lightbox button{position:absolute; top:12px; right:14px; font-size:1.8rem;
+    background:none; border:none; color:#fff; cursor:pointer}
+
+  @media (max-width:600px){
+    .brand{font-size:.9rem}
+    nav.links a{font-size:.78rem; padding:5px 8px}
+  }
+
+  /* ---------- Animations ---------- */
+  #bubbles{position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:30}
+  .bubble{
+    position:absolute; top:-40px; border-radius:50%;
+    background:radial-gradient(circle at 30% 30%, rgba(255,255,255,.95) 0 12%, rgba(255,240,200,.55) 25%, rgba(232,190,90,.28) 60%, rgba(201,162,74,.10) 100%);
+    box-shadow:0 0 12px rgba(255,236,180,.9), inset 0 0 8px rgba(255,255,255,.6);
+    animation-name:fall, sway, glow;
+    animation-timing-function:linear, ease-in-out, ease-in-out;
+    animation-iteration-count:1, infinite, infinite;
+    animation-fill-mode:forwards, none, none;
+    will-change:transform,opacity;
+  }
+  @keyframes fall{
+    0%{transform:translateY(0); opacity:0}
+    8%{opacity:1}
+    92%{opacity:.9}
+    100%{transform:translateY(110vh); opacity:0}
+  }
+  @keyframes sway{
+    0%,100%{margin-left:0}
+    50%{margin-left:var(--sway,20px)}
+  }
+  @keyframes glow{
+    0%,100%{filter:brightness(1)}
+    50%{filter:brightness(1.35)}
+  }
+  /* Photo de la page 1 : léger flottement et reflet lumineux */
+  .hero-photo{position:relative; overflow:hidden; border-radius:6px}
+  .hero-photo img{animation:float 6s ease-in-out infinite; transform-origin:center}
+  .hero-photo::after{
+    content:""; position:absolute; top:0; left:-75%; width:50%; height:100%;
+    background:linear-gradient(100deg, transparent 0%, rgba(255,255,255,.55) 50%, transparent 100%);
+    transform:skewX(-20deg); animation:sheen 5s ease-in-out infinite; pointer-events:none;
+  }
+  @keyframes float{
+    0%,100%{transform:translateY(0) scale(1)}
+    50%{transform:translateY(-6px) scale(1.015)}
+  }
+  @keyframes sheen{
+    0%{left:-75%}
+    55%,100%{left:130%}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .bubble,.hero-photo img,.hero-photo::after{animation:none !important}
+    .bubble{display:none}
+  }
+
+  @media print{ header.menu{display:none} section{page-break-inside:avoid} }
+</style>
+</head>
+<body>
+
+<header class="menu">
+  <div class="bar">
+    <div class="brand">Papa Ekwo Andreas</div>
+    <nav class="links" aria-label="Sections">
+      <a href="#accueil">Accueil</a>
+      <a href="#faire-part">Faire-part</a>
+      <a href="#biographie">Biographie</a>
+      <a href="#temoignages">Témoignages</a>
+      <a href="#souvenirs">Souvenirs</a>
+      <a href="#programme">Programme</a>
+      <a href="#lieu">Lieu</a>
+    </nav>
+  </div>
+</header>
+
+<section id="accueil">
+  <div class="wrap">
+    <figure class="scan hero-photo"><img src="img/page-01.jpg" width="1122" height="1402" alt="Page 1"></figure>
+  </div>
+</section>
+
+<section id="faire-part" class="alt">
+  <div class="wrap">
+    <h2 class="title">Faire-part</h2>
+    <figure class="scan"><img src="img/page-02.jpg" width="1086" height="1448" alt="Page 2 – Faire-part"></figure>
+  </div>
+</section>
+
+<section id="biographie">
+  <div class="wrap">
+    <h2 class="title">Biographie</h2>
+    <figure class="scan"><img src="img/page-03.jpg" width="853" height="1280" alt="Page 3 – Biographie"></figure>
+  </div>
+</section>
+
+<section id="temoignages" class="alt">
+  <div class="wrap">
+    <h2 class="title">Témoignages</h2>
+    <figure class="scan"><img src="img/page-04.jpg" width="1024" height="1536" alt="Page 4 – Témoignages"></figure>
+    <figure class="scan"><img src="img/page-05.jpg" width="1024" height="1536" alt="Page 5 – Témoignages"></figure>
+    <figure class="scan"><img src="img/page-06.jpg" width="1024" height="1535" alt="Page 6 – Témoignages"></figure>
+    <figure class="scan"><img src="img/page-07.jpg" width="1024" height="1535" alt="Page 7 – Témoignages"></figure>
+    <figure class="scan"><img src="img/page-08.jpg" width="1024" height="1536" alt="Page 8 – Témoignages"></figure>
+  </div>
+</section>
+
+<section id="souvenirs">
+  <div class="wrap">
+    <h2 class="title">Souvenirs</h2>
+    <figure class="scan"><img src="img/page-09.jpg" width="1010" height="1536" alt="Page 9 – Souvenirs"></figure>
+    <figure class="scan"><img src="img/page-10.jpg" width="1152" height="1536" alt="Page 10 – Souvenirs"></figure>
+  </div>
+</section>
+
+<section id="programme" class="alt">
+  <div class="wrap">
+    <h2 class="title">Programme</h2>
+    <figure class="scan"><img src="img/page-11.jpg" width="1024" height="1536" alt="Page 11 – Programme des obsèques"></figure>
+  </div>
+</section>
+
+<section id="lieu">
+  <div class="wrap">
+    <h2 class="title">Lieu</h2>
+    <figure class="scan"><img src="img/page-12.jpg" width="1086" height="1448" alt="Page 12 – Plan de localisation"></figure>
+  </div>
+</section>
+
+<footer style="text-align:center;padding:28px 16px 36px;font-size:.85rem;color:#6e6259;line-height:1.6">
+  <p style="margin:0">© Papa Tagni Ekwo Andreas · Tous droits réservés</p>
+  <p style="margin:6px 0 0">Site réalisé avec <a href="https://landingpagefairepart.netlify.app/" target="_blank" rel="noopener" style="color:#7a1f2b;font-weight:bold">Faire-part</a></p>
+</footer>
+
+<div id="bubbles" aria-hidden="true"></div>
+
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Agrandissement">
+  <button id="lb-close" aria-label="Fermer">&times;</button>
+  <img id="lb-img" alt="">
+</div>
+
+<script>
+
+  // Bulles lumineuses qui descendent sur tout le site
+  (function(){
+    const box = document.getElementById('bubbles');
+    if (!box || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const TOTAL = 45;
+    function make(initial){
+      const b = document.createElement('div');
+      b.className = 'bubble';
+      const size = 10 + Math.random() * 26;
+      b.style.width = size + 'px';
+      b.style.height = size + 'px';
+      b.style.left = (Math.random() * 100) + 'vw';
+      b.style.setProperty('--sway', (Math.random() * 40 - 20) + 'px');
+      const dur = 9 + Math.random() * 9;          // 9 à 18 s
+      const swayDur = 2.5 + Math.random() * 2.5;
+      b.style.animationDuration = dur + 's, ' + swayDur + 's, ' + (1.5 + Math.random()*2) + 's';
+      b.style.animationDelay = (initial ? -Math.random() * dur : 0) + 's, 0s, 0s';
+      b.addEventListener('animationiteration', () => {}, false);
+      box.appendChild(b);
+      b.addEventListener('animationend', (e) => {
+        if (e.animationName === 'fall') { b.remove(); box.appendChild(make(false)); }
+      });
+      return b;
+    }
+    for (let i = 0; i < TOTAL; i++) box.appendChild(make(true));
+  })();
+
+(function(){
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lb-img');
+  function closeLb(){ lb.classList.remove('open'); }
+  document.querySelectorAll('figure.scan img').forEach(img => {
+    img.addEventListener('click', () => { lbImg.src = img.src; lbImg.alt = img.alt; lb.classList.add('open'); });
+  });
+  document.getElementById('lb-close').addEventListener('click', closeLb);
+  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+})();
+</script>
+</body>
+</html>
